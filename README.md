@@ -1,5 +1,7 @@
 # Negative Resolution of Sverdlovsk Notebook Problem T37 (`MATH-10008`)
 
+[![unsolved-science PR #4897](https://img.shields.io/badge/unsolved--science-PR%20%234897-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4897)
+
 This repository contains a complete, machine-verified negative resolution of **Problem T37** (Al. A. Markov) from:
 
 > *The Sverdlovsk Notebook* (*Sverdlovskaya Tetrad*), 1st ed. (1969), Problem 37; English translation by M. Petrich in L. N. Shevrin (ed.), *"The Sverdlovsk tetrad"*, *Semigroup Forum* **4** (1972), pp. 274–280, p. 277.
