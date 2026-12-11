@@ -1,0 +1,16 @@
+{
+  "title": "Negative Resolution of Sverdlovsk Notebook Problem T37 (MATH-10008)",
+  "description": "Pure Lean 4 (Init-only) negative resolution of Sverdlovsk Notebook Problem T37 (Al. A. Markov, Semigroup Forum 1972 / MATH-10008): explicit 9-word maximal free subsemigroup of {0,1}^+ with no left unitary element",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

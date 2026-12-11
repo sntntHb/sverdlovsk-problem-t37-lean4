@@ -1,6 +1,7 @@
 # Negative Resolution of Sverdlovsk Notebook Problem T37 (`MATH-10008`)
 
 [![unsolved-science PR #4897](https://img.shields.io/badge/unsolved--science-PR%20%234897-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4897)
+[![Verify Lean 4](https://github.com/sntntHb/sverdlovsk-problem-t37-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/sverdlovsk-problem-t37-lean4/actions/workflows/verify.yml)
 
 This repository contains a complete, machine-verified negative resolution of **Problem T37** (Al. A. Markov) from:
 
